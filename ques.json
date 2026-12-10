@@ -1,0 +1,82 @@
+[
+    {
+        "q": "What is the largest planet in our solar system?",
+        "a": "Jupiter"
+    },
+    {
+        "q": "How many days are there in a leap year?",
+        "a": "366"
+    },
+    {
+        "q": "What is the chemical symbol for water?",
+        "a": "H2O"
+    },
+    {
+        "q": "Which planet is known as the Red Planet?",
+        "a": "Mars"
+    },
+    {
+        "q": "How many continents are there?",
+        "a": "7"
+    },
+    {
+        "q": "Who invented the telephone?",
+        "a": "Alexander Graham Bell"
+    },
+    {
+        "q": "What is the full form of HTML?",
+        "a": "HyperText Markup Language"
+    },
+    {
+        "q": "What is the full form of RAM?",
+        "a": "Random Access Memory"
+    },
+    {
+        "q": "Which data type stores True or False values in Python?",
+        "a": "Boolean"
+    },
+    {
+        "q": "Which keyword is used to define a function in Python?",
+        "a": "def"
+    },
+    {
+        "q": "Which function is used to find the length of a list in Python?",
+        "a": "len()"
+    },
+    {
+        "q": "Which symbol is used for comments in Python?",
+        "a": "#"
+    },
+    {
+        "q": "Which Python library is commonly used for data analysis?",
+        "a": "Pandas"
+    },
+    {
+        "q": "Which Python library is used for numerical computing?",
+        "a": "NumPy"
+    },
+    {
+        "q": "What does EDA stand for?",
+        "a": "Exploratory Data Analysis"
+    },
+    {
+        "q": "What is the process of predicting future values from past data called?",
+        "a": "Forecasting"
+    },
+    {
+        "q": "Which machine learning technique uses labelled data?",
+        "a": "Supervised Learning"
+    },
+    {
+        "q": "What is the output of 2 ** 3 in Python?",
+        "a": "8"
+    },
+    {
+        "q": "Which SQL command is used to retrieve data?",
+        "a": "SELECT"
+    },
+    {
+        "q": "What does DBMS stand for?",
+        "a": "Database Management System"
+    }
+]
